@@ -1,0 +1,49 @@
+/* src/components/QuantityControl.css */
+.qty-add-btn {
+  background-color: #059669;
+  color: #ffffff;
+  border: none;
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.qty-add-btn:hover {
+  background-color: #047857;
+}
+
+.qty-control-box {
+  display: flex;
+  align-items: center;
+  background-color: #059669;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.qty-btn {
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  width: 28px;
+  height: 28px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-btn:hover {
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+.qty-count {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 0 0.4rem;
+}

@@ -1,0 +1,33 @@
+.dropdown-trigger-container {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.products-nav-link {
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #374151;
+  transition: color 0.2s;
+}
+
+.products-nav-link:hover {
+  color: #059669;
+}
+
+.dropdown-toggle-btn {
+  background: transparent;
+  border: none;
+  color: #374151;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+}
+
+.dropdown-toggle-btn:hover {
+  color: #059669;
+}
